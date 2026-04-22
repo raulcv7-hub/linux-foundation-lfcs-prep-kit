@@ -1,0 +1,61 @@
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+LFCS Personal Study & Lab Repository
+Copyright (c) 2026 raulcv7-hub (https://github.com/raulcv7-hub)
+
+This repository and all documentation, study guides, lab exercises, mock exams,
+and helper scripts contained herein are licensed under the:
+
+  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License
+  (CC BY-NC-SA 4.0)
+
+Summary of Terms (for full legal text, see canonical URI below):
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format.
+  - Adapt — remix, transform, and build upon the material (including personal
+    study notes, VM labs, and AI/LLM study workflows).
+
+Under the following terms:
+  1. Attribution (BY) — You must give appropriate credit, provide a link to
+     the license and source repository, and indicate if changes were made.
+     You may do so in any reasonable manner, but not in any way that suggests
+     the licensor endorses you or your use.
+  2. NonCommercial (NC) — You may NOT use the material for commercial
+     purposes. Commercial resale, paid courses, paywalled platforms, paid
+     ebooks, or monetization of this repository or derivatives is strictly
+     prohibited. Intended strictly for personal self-study, learning, and
+     non-commercial educational use.
+  3. ShareAlike (SA) — If you remix, transform, or build upon the material,
+     you must distribute your contributions under the same CC BY-NC-SA 4.0
+     license.
+  4. No Additional Restrictions — You may not apply legal terms or
+     technological measures that legally restrict others from doing anything
+     the license permits.
+
+Full Legal Code:
+  Human-readable deed: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  Full legal text:     https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+  Plaintext legalcode: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+
+Disclaimer of Warranty:
+  THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+  LIABILITY ARISING FROM THE USE OF THIS MATERIAL OR EXECUTION OF LAB/EXAM
+  COMMANDS ON ANY SYSTEM OR VIRTUAL MACHINE.
+
+Trademark & Affiliation Notice:
+  "Linux Foundation" and "LFCS" (Linux Foundation Certified System
+  Administrator) are registered trademarks of The Linux Foundation. Ubuntu is a
+  trademark of Canonical Ltd.; Rocky Linux and AlmaLinux are trademarks of
+  their respective foundations. This repository is an independent personal
+  study compilation and is not affiliated with, endorsed by, or sponsored by
+  The Linux Foundation or any Linux distribution vendor.
+
+Source Acknowledgment Notice:
+  This project was compiled, modernized, and structured for personal study and
+  LLM-assisted learning from official public documentation and open community
+  LFCS/Linux study materials. Third-party trademarks and underlying public
+  works retain their respective notices where applicable.

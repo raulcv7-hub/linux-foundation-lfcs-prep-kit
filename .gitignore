@@ -1,0 +1,6 @@
+*.iso
+*.vdi
+*.vmdk
+*.qcow2
+*.sh
+.local/
